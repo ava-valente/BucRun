@@ -1,0 +1,28 @@
+BucRun Requirements (3/25/2026)
+1.	Must be 800x400 pixels – mandatory non-functional
+2.	Must have 8-bit Graphics – mandatory functional
+3.	Must have Source Control (GitHub) - mandatory non-functional
+4.	Must have a user menu screen – mandatory functional
+a.	Must have Play menu option – mandatory functional
+b.	Must have Upgrades menu option - mandatory functional
+c.	Must have Settings menu option – mandatory functional
+d.	Must have Quit menu option – mandatory functional
+5.	Must have Bucky in a fixed position toward the left side of the screen – mandatory non-functional
+a.	The sprite must move vertically by itself, not moving the background - mandatory non-functional
+6.	Must have controls for jumping - mandatory functional
+a.	Must have tap control for jumping – mandatory non-functional
+b.	Must have keyboard control for jumping – mandatory non-functional
+7.	Must have player hitbox around sprite – mandatory functional
+a.	Can have –1 pixel offset for looking like a collision – optional non-functional
+8.	Must jump a fixed height – mandatory functional
+9.	Must have obstacles that can be generated procedurally (prefab) - mandatory functional
+a.	Must be generated within the set configurations – mandatory non-functional
+10.	Must have score system based off time and item pickups – mandatory functional
+11.	Must have upgrade system – mandatory functional
+a.	Must have currency system -mandatory functional
+i.	Must pick up from runs – mandatory non-functional
+b.	Must have character unlockable items – mandatory functional
+c.	Must have power up upgrades – mandatory functional
+12.	Can have missions with rewards – optional functional
+13.	Can have an online leaderboard (arcade style) - optional functional
+14.	Must have save progression system - optional functional
